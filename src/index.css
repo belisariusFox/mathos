@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+::selection { background: #bff35e; color: #0b0d10; }
+
+body {
+  background: #0b0d10;
+  color: #e6e9ee;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+input[type=range] {
+  -webkit-appearance: none; appearance: none;
+  height: 4px; border-radius: 99px; background: #262b33; outline: none;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 16px; height: 16px; border-radius: 50%;
+  background: #bff35e; cursor: pointer; border: 3px solid #0b0d10;
+  box-shadow: 0 0 0 1px #bff35e;
+}
+input[type=range]::-moz-range-thumb {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: #bff35e; cursor: pointer; border: 3px solid #0b0d10;
+}
+
+.scrl::-webkit-scrollbar { width: 10px; height: 10px; }
+.scrl::-webkit-scrollbar-thumb { background: #262b33; border-radius: 99px; border: 3px solid #0b0d10; }
+
+/* hover states (the DC prototype used a custom style-hover attr) */
+.nav-btn:hover { background: #171c22; }
+.subject:hover { border-color: rgba(255,255,255,.2); background: #171c22; }
+.ghost-btn:hover { background: #222831; }

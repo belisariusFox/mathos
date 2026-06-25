@@ -30,7 +30,7 @@ Architettura decisa: **frontend statico + mini-backend** per verificare i pagame
 ### Fase 0 — Setup ✅ (oggi)
 Repo + import del sorgente design (`design/`) + roadmap. **Fatto.**
 
-### Fase 1 — Liberare il runtime
+### Fase 1 — Liberare il runtime ✅
 Portare il prototipo fuori dall'editor di design, in un'app che gira da sola.
 - [ ] Scaffold Vite + React + TS.
 - [ ] `DCLogic` → componente React; `state` → `useState`/`useReducer`.
@@ -39,7 +39,7 @@ Portare il prototipo fuori dall'editor di design, in un'app che gira da sola.
 - [ ] Deploy statico su Vercel.
 - **Done quando:** le 5 schermate funzionano identiche al prototipo, su un URL pubblico, senza `support.js`.
 
-### Fase 2 — Contenuto data-driven *(la fase che conta)*
+### Fase 2 — Contenuto data-driven *(la fase che conta)* ✅
 Trasformare lezioni/quiz/materie da hardcoded a dati.
 - [ ] Schema contenuti: `Subject → Topic → { lesson, playground?, sim?, quiz }`.
 - [ ] Estrarre l'unica lezione esistente nello schema, come riferimento.
