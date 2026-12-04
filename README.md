@@ -1,5 +1,7 @@
 # Mathos
 
+> solo una prova, niente di più.
+
 Piattaforma di studio matematico (e scientifico) interattiva. Lezioni con grafici
 manipolabili, playground di funzioni, simulazioni animate, quiz con feedback.
 

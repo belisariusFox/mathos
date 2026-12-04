@@ -28,7 +28,7 @@ Architettura decisa: **frontend statico + mini-backend** per verificare i pagame
 ## Fasi
 
 ### Fase 0 — Setup ✅ (oggi)
-Repo + import del sorgente design (`design/`) + roadmap. **Fatto.**
+Repo + import del prototipo + roadmap. **Fatto.**
 
 ### Fase 1 — Liberare il runtime ✅
 Portare il prototipo fuori dall'editor di design, in un'app che gira da sola.
